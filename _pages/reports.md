@@ -19,6 +19,11 @@ author_profile: true
   .rp-pub .rp-org { color:#7a4fa3; }
   .rp-card.rp-thesis { border-left-color:#b5651d; }
   .rp-thesis .rp-org { color:#b5651d; }
+  .rp-card.rp-current { border-left-color:#0f7b6c; }
+  .rp-current .rp-org { color:#0f7b6c; }
+  .rp-badge { display:inline-block; margin-left:.5em; padding:.1em .55em; border-radius:999px; background:#e6f4f1; color:#0f7b6c; font-size:.9em; letter-spacing:.04em; vertical-align:middle; }
+  .rp-tags { display:flex; flex-wrap:wrap; gap:.35em; margin:0 0 .7em; }
+  .rp-tags span { padding:.15em .55em; border-radius:4px; background:#f6f8fa; border:1px solid #e1e4e8; font-size:.68em; color:#57606a; }
   .rp-title { margin:.2em 0 .1em !important; font-size:1em !important; font-weight:700; line-height:1.35; }
   .rp-date { margin:0 0 .6em !important; font-size:.75em !important; color:#6a737d; }
   .rp-body p { font-size:.85em; margin:0 0 .6em; }
@@ -54,9 +59,10 @@ Welcome to **Olivia Chatterjee’s Research & Technical Reports** — a collecti
 <ul class="rp-nav">
   <li><a href="#portfolio">1. Research and Project Portfolio</a></li>
   <li><a href="#publications">2. Publications / Preprints</a></li>
-  <li><a href="#undergrad-thesis">3. Undergraduate Thesis</a></li>
-  <li><a href="#research-reports">4. Research Project Reports</a></li>
-  <li><a href="#industry-reports">5. Industry Project Reports</a></li>
+  <li><a href="#current-project">3. Current Project</a></li>
+  <li><a href="#undergrad-thesis">4. Undergraduate Thesis</a></li>
+  <li><a href="#research-reports">5. Research Project Reports</a></li>
+  <li><a href="#industry-reports">6. Industry Project Reports</a></li>
 </ul>
 
 ## 1. Research and Project Portfolio (Summary Deck)
@@ -106,7 +112,28 @@ Welcome to **Olivia Chatterjee’s Research & Technical Reports** — a collecti
   </div>
 </div>
 
-## 3. Undergraduate Thesis
+## 3. Current Project
+{: #current-project}
+
+<div class="rp-card rp-current">
+  <div class="rp-body">
+    <p class="rp-org">Ongoing Research Project <span class="rp-badge">In progress</span></p>
+    <p class="rp-title">Audio Fact-Checking Agent (AFCA)</p>
+    <div class="rp-tags">
+      <span>Speech Recognition</span><span>Speaker Diarisation</span><span>Claim Detection</span><span>Information Retrieval</span><span>NLI</span><span>LLMs</span>
+    </div>
+    <p>Developing an agent that identifies factual claims in spoken content and verifies them against evidence retrieved from external sources, combining speech recognition, speaker diarisation, claim detection, information retrieval, natural language inference and large language models. Current work focuses on improving evidence selection, identifying contradictions, evaluating the reliability of verdicts and reducing verification time.</p>
+    <p class="rp-label">Download Presentation:</p>
+    <div class="rp-links">
+      <a class="btn btn--primary btn--small" href="/assets/report/AFCA%20Presentation.pdf" target="_blank" rel="noopener noreferrer">AFCA Presentation.pdf</a>
+    </div>
+  </div>
+  <div class="rp-qr">
+    <figure><img src="/assets/qr/afca-presentation.svg" alt="QR code: AFCA Presentation"><figcaption>AFCA Presentation</figcaption></figure>
+  </div>
+</div>
+
+## 4. Undergraduate Thesis
 {: #undergrad-thesis}
 
 <div class="rp-card rp-thesis">
@@ -129,7 +156,7 @@ Welcome to **Olivia Chatterjee’s Research & Technical Reports** — a collecti
   </div>
 </div>
 
-## 4. Research Project Reports
+## 5. Research Project Reports
 {: #research-reports}
 
 <div class="rp-card">
@@ -188,7 +215,7 @@ Welcome to **Olivia Chatterjee’s Research & Technical Reports** — a collecti
   </div>
 </div>
 
-## 5. Industry Project Reports
+## 6. Industry Project Reports
 {: #industry-reports}
 
 <div class="rp-card rp-industry">
